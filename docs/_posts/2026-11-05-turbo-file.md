@@ -22,7 +22,7 @@ ASCII Corporation decided to solve this problem in 1986 with the Turbo File (TF)
 
 (Source: [FamiWiki](https://famiwiki.net/wiki/Turbo_File))
 
-19 Famicom games ending up supporting the Turbo File. Popular games and franchises include:
+19 Famicom games ended up supporting the Turbo File. Popular games and franchises include:
 - Wizardry series
 - Best Play Pro Yakyuu series
 - Derby Stallion series
